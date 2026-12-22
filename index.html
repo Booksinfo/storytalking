@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>11月22日（日）最終開催｜ストーリートーキング®1Dayセミナー＆アカデミー13期説明会｜宝来光子</title>
-<meta name="description" content="ストーリートーキング®1Dayセミナー＆アカデミー13期説明会の最終開催は、2026年11月22日（日）10:00〜13:00（日本時間）。宝来光子と1分ストーリーを考え、実際に話しながら学ぶオンラインセミナーです。参加費3,300円（税込）・定員8名。">
+<title>買いたくなる1分ストーリー実践勉強会｜宝来式ストーリートーキング®｜宝来光子</title>
+<meta name="description" content="売れる話し方には「型」がある！宝来光子による「買いたくなる1分ストーリー実践勉強会」。2027年1月12日（火）・15日（金）・21日（木）14:00〜16:00、オンライン開催。参加費3,300円（税込）・各回20名。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -74,6 +74,37 @@ header.top a{color:#fff;text-shadow:0 1px 4px rgba(11,22,48,.8);font-size:14px;m
 .hero-date small{display:block;color:var(--gold-l);font-size:.85em}
 .tagline{font-family:var(--serif);font-size:clamp(15px,3.8vw,19px);line-height:1.9;color:#e8ecf6;margin:0}
 .tagline b{color:var(--gold-l);font-weight:700;border-bottom:2px solid var(--red)}
+
+/* ===== HERO（キービジュアル版） ===== */
+.kv{background:linear-gradient(180deg,#fdf1f3,#fbe6ea);color:var(--ink);position:relative}
+.kv-inner{max-width:1180px;margin:0 auto;display:grid;gap:0}
+.kv-img{margin:0;min-width:0}
+.kv-img img{width:100%;height:auto;aspect-ratio:1/1;display:block}
+.kv-text{padding:28px 20px 34px;text-align:center;min-width:0}
+.kv-brand{font-family:var(--serif);color:#a3123a;font-weight:700;font-size:clamp(14px,3.8vw,17px);letter-spacing:.06em;margin:0 0 6px}
+.kv-for{display:inline-block;font-weight:900;font-size:clamp(15px,4.2vw,19px);color:#fff;background:#a3123a;border-radius:999px;padding:4px 18px;margin:0 0 16px}
+.kv-dates{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px}
+.kv-dates li{background:#fff;border:2px solid #e9b7c3;border-radius:10px;padding:8px 12px;font-weight:900;color:#5b0f22;font-size:clamp(17px,4.8vw,21px);line-height:1.4}
+.kv-dates li span{font-weight:700;font-size:.82em;color:var(--ink);margin-left:.6em;white-space:nowrap}
+.kv-meta{font-weight:700;color:#5b0f22;margin:0 0 6px;font-size:clamp(14px,3.8vw,16px)}
+.kv-meta b{color:#a3123a}
+.kv .tagline{color:#5a3a40;font-size:clamp(14px,3.6vw,17px)}
+.kv .tagline b{color:#a3123a;border-bottom-color:#e6a3b3}
+@media(min-width:900px){
+  .kv-inner{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;padding:28px 24px}
+  .kv-img img{border-radius:6px;box-shadow:0 14px 36px rgba(140,20,50,.18)}
+  .kv-text{text-align:left;padding:20px 8px 20px 40px}
+  .kv-dates li{display:flex;justify-content:space-between}
+}
+header.top b{color:#a3123a;text-shadow:none}
+header.top a{color:#a3123a;text-shadow:none;font-weight:700;border-bottom-color:#a3123a}
+@media(max-width:899px){header.top{display:none}}
+/* 紹介動画 */
+.movie{background:var(--navy-d);padding:44px 0 48px}
+.movie .eyebrow{color:var(--gold-l)}
+.movie h2{color:#fff;margin-bottom:18px}
+.movie .hero-media{max-width:860px;margin:0 auto;border-radius:8px;overflow:hidden}
+.movie .hero-media:after{display:none}
 
 /* info band under hero */
 .infoband{background:var(--cream);border-bottom:1px solid var(--line);padding:32px 0 36px}
@@ -225,7 +256,7 @@ header.top a{color:#fff;text-shadow:0 1px 4px rgba(11,22,48,.8);font-size:14px;m
 .slots li.open .st{background:#14a05c;color:#fff;box-shadow:0 3px 0 #0d6b3d}
 .slots .new{display:inline-block;font-family:var(--sans);font-weight:900;font-size:12px;color:#fff;background:#ff6a00;border-radius:4px;padding:1px 8px;margin:0 0 4px;letter-spacing:.06em}
 @keyframes blink{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
-/* 最終開催のご案内 */
+/* 開催決定のご案内 */
 .extra{background:linear-gradient(180deg,#fff7d6,#fffdf4);border-bottom:1px solid var(--line);padding:40px 0 44px}
 .extra-head{text-align:center;margin:0 0 20px}
 .extra-head h2{font-family:var(--sans);font-weight:900;color:#e60012;font-size:clamp(25px,7vw,40px);line-height:1.35;margin:0 0 6px;text-shadow:2px 2px 0 #fff}
@@ -277,20 +308,20 @@ footer a{color:var(--gold-l)}
 
 <main>
 <!-- ===== 01 HERO ===== -->
-<div class="hero" id="top">
-  <div class="hero-media">
-    <video id="heroVideo" autoplay muted playsinline preload="auto" controls controlslist="nodownload" poster="assets/pr-poster.jpg" aria-label="ストーリートーキング アカデミー 紹介動画">
-      <source src="assets/pr.mp4" type="video/mp4">
-      動画を再生できない場合は、<a href="assets/pr.mp4">こちらから視聴</a>してください。
-    </video>
-    <button class="unmute" id="unmute" type="button" aria-label="音声をオンにして最初から再生する">🔊 音を出して最初から見る</button>
-  </div>
-  <div class="hero-text">
-    <p class="brand-line">宝来式人生を変えるトークメソッド</p>
-    <h1 class="brand-main"><span class="ib">「ストーリー</span><span class="ib">トーキング<span class="reg">®</span>」</span></h1>
-    <p class="seminar"><span class="ib"><span>ストーリートーキング®</span>1Dayセミナー</span><span class="ib">＆アカデミー13期説明会</span></p>
-    <p class="hero-date"><strong>あと一日！</strong><span class="ib">11月22日（日）のみ！</span><small>10:00〜13:00（日本時間）</small></p>
-    <p class="tagline">あなたの経験を、<b>誰かの心を動かす言葉</b>に。<br>実際に話しながら学ぶ、3時間。</p>
+<div class="kv" id="top">
+  <div class="kv-inner">
+    <h1 class="kv-img"><img src="assets/kv.jpg" width="1000" height="1000" alt="売れる話し方には「型」がある！ 買いたくなる1分ストーリー実践勉強会 たった1分自己紹介しただけで、売上5倍、10倍に！ 講師 宝来光子"></h1>
+    <div class="kv-text">
+      <p class="kv-brand"><span class="ib">宝来式人生を変えるトークメソッド</span><span class="ib">「ストーリートーキング®」</span></p>
+      <p class="kv-for"><span class="ib">経営者・起業家のための</span> <span class="ib">オンライン実践勉強会</span></p>
+      <ul class="kv-dates">
+        <li>2027年1月12日（火）<span>14:00〜16:00</span></li>
+        <li>2027年1月15日（金）<span>14:00〜16:00</span></li>
+        <li>2027年1月21日（木）<span>14:00〜16:00</span></li>
+      </ul>
+      <p class="kv-meta"><span class="ib">各回2時間／オンライン（Zoom）</span>／<span class="ib"><b>3,300円（税込）</b>／各回20名</span></p>
+      <p class="tagline">あなたの経験を、<b>誰かの心を動かす言葉</b>に。<br>実際に話しながら学ぶ、2時間。</p>
+    </div>
   </div>
 </div>
 
@@ -298,26 +329,42 @@ footer a{color:var(--gold-l)}
   <div class="wrap narrow">
     <ul class="facts">
       <li><small>開催方法</small><strong>オンライン</strong></li>
-      <li><small>時間</small><strong>3時間</strong></li>
+      <li><small>時間</small><strong>各回2時間</strong></li>
       <li><small>参加費</small><strong>3,300円（税込）</strong></li>
-      <li><small>定員</small><strong>8名</strong></li>
+      <li><small>定員</small><strong>各回20名</strong></li>
     </ul>
     <div class="cta-row">
-      <a class="btn pulse" data-form href="#" target="_blank" rel="noopener">11月22日のセミナーに申し込む</a>
-      <p class="note" style="margin-top:12px">実践セミナーのため、お顔を出して参加できる方が対象です。</p>
+      <a class="btn pulse" data-form href="#" target="_blank" rel="noopener">日程を選んで勉強会に申し込む</a>
+      <p class="note" style="margin-top:12px">2027年1月12日（火）・15日（金）・21日（木）の3日程から選択／実践形式のため、お顔を出して参加できる方が対象です。<br>※「売上5倍、10倍」は受講生の一例であり、成果を保証するものではありません。</p>
       <a class="link sub" href="#compare">学ぶ前と学んだあとの声を聴く ↓</a>
     </div>
   </div>
 </div>
 
-<!-- ===== 最終開催のご案内 ===== -->
+<!-- ===== 開催決定のご案内 ===== -->
 <section class="extra" id="extra">
   <div class="wrap narrow">
     <div class="extra-head">
-      <h2><span class="ib">あと一日！</span><b class="ib">11月22日（日）のみ！</b></h2>
-      <p>10:00〜13:00（日本時間）</p>
+      <h2><span class="ib">2027年1月</span><b class="ib">開催決定！</b></h2>
+      <p><span class="ib">3日程からお選びいただけます</span><span class="ib">（各回20名・先着順）</span></p>
     </div>
-    <div class="cta-row"><a class="btn pulse" data-form href="#" target="_blank" rel="noopener">11月22日のセミナーに申し込む</a></div>
+    <ul class="slots" data-slots></ul>
+    <div class="cta-row"><a class="btn pulse" data-form href="#" target="_blank" rel="noopener">日程を選んで勉強会に申し込む</a></div>
+  </div>
+</section>
+
+<!-- ===== 紹介動画 ===== -->
+<section class="movie">
+  <div class="wrap">
+    <p class="eyebrow">MOVIE</p>
+    <h2>まずは動画でご覧ください</h2>
+    <div class="hero-media">
+    <video id="heroVideo" autoplay muted playsinline preload="auto" controls controlslist="nodownload" poster="assets/pr-poster.jpg" aria-label="ストーリートーキング アカデミー 紹介動画">
+      <source src="assets/pr.mp4" type="video/mp4">
+      動画を再生できない場合は、<a href="assets/pr.mp4">こちらから視聴</a>してください。
+    </video>
+    <button class="unmute" id="unmute" type="button" aria-label="音声をオンにして最初から再生する">🔊 音を出して最初から見る</button>
+  </div>
   </div>
 </section>
 
@@ -399,7 +446,7 @@ footer a{color:var(--gold-l)}
 
     <div class="cta-row">
       <p class="lead">今度は、あなたの言葉で体験してみませんか。</p>
-      <a class="btn" data-form href="#" target="_blank" rel="noopener">11月22日のセミナーに申し込む</a>
+      <a class="btn" data-form href="#" target="_blank" rel="noopener">日程を選んで勉強会に申し込む</a>
     </div>
   </div>
 </section>
@@ -426,7 +473,7 @@ footer a{color:var(--gold-l)}
         <p class="booksub">売れる話し方には「型」がある。</p>
         <p>商品やサービスを“売るため”に、聞き手の想像力を刺激し、共感を呼ぶ「ストーリーの作り方」と、それを「1分間で伝える売り方」を教える初の著書。会社のストーリー、商品に関わる人のストーリー、お客様の声のストーリーも紹介しています。</p>
         <div class="toc"><b>主な内容</b><br>商品・サービスの「1分ストーリー」の作り方／「会社」「関わる人」「お客様の声」の1分ストーリー／効果的な伝え方（言葉の使い方・フレーズ集）</div>
-        <p>今回の1Dayでは、本で知った伝え方を、自分の経験や想いを使って<b>実際に話しながら</b>学びます。初めてこの方法に触れる方も、まずは体験するところから。</p>
+        <p>今回の勉強会では、本で知った伝え方を、自分の経験や想いを使って<b>実際に話しながら</b>学びます。初めてこの方法に触れる方も、まずは体験するところから。</p>
         <p class="bookmeta">宝来光子（著）／日本実業出版社／四六判・304ページ／2026年6月5日発売／定価1,870円（税込）</p>
         <div class="bookbtns">
           <a class="btn" href="https://www.amazon.co.jp/dp/4534062761/" target="_blank" rel="noopener">Amazonで書籍を見る</a>
@@ -440,9 +487,8 @@ footer a{color:var(--gold-l)}
 <section class="cream">
   <div class="wrap">
     <p class="eyebrow">CURRICULUM</p>
-    <h2>1Day体験セミナーで<br>身につく3つのこと</h2>
+    <h2>実践勉強会で<br>身につく3つのこと</h2>
     <p style="max-width:760px">“売り込まずに選ばれる”伝え方の入り口を、実践を通して体感いただけます。</p>
-    <p class="next-note">セミナー終了後、ストーリートーキング®アカデミー13期についてのご紹介をいたします。</p>
     <ol class="learn">
       <li><h3>聞き手を引き込む<br>ストーリーの作り方</h3><p>ストーリートーキング®の基本構成を、実例を通してインプット。</p></li>
       <li><h3>感情を揺さぶる<br>言葉の選び方</h3><p>相手の心を動かす語彙・表現の選び方を体感的に学ぶ。</p></li>
@@ -454,7 +500,7 @@ footer a{color:var(--gold-l)}
 <section class="gift">
   <div class="wrap">
     <p class="eyebrow">SPECIAL GIFT</p>
-    <h2>セミナー受講特典</h2>
+    <h2>勉強会 参加特典</h2>
     <p style="max-width:760px">ご参加いただいた方に、今回だけの豪華特典をご用意しました。</p>
     <ul class="gifts">
       <li><span class="gno">特典 ①</span><h3>『惹きつける！仕事が取れる！行列ができる1分間自己紹介』説明動画</h3><p>自己紹介ひとつで印象が変わる、1分間自己紹介の作り方を動画で解説。</p></li>
@@ -515,7 +561,7 @@ footer a{color:var(--gold-l)}
 
     <div class="cta-row">
       <p class="lead">あなたも、自分の言葉で体験してみませんか。</p>
-      <a class="btn" data-form href="#" target="_blank" rel="noopener">11月22日のセミナーに申し込む</a>
+      <a class="btn" data-form href="#" target="_blank" rel="noopener">日程を選んで勉強会に申し込む</a>
     </div>
   </div>
 </section>
@@ -525,26 +571,25 @@ footer a{color:var(--gold-l)}
   <div class="wrap narrow">
     <p class="eyebrow">SCHEDULE</p>
     <h2>開催概要と日程</h2>
-    <h3>最終開催日時（日本時間）</h3>
+    <h3>開催日時（日本時間）</h3>
     <ul class="slots" id="slots" data-slots></ul>
     <table class="info">
-      <tr><th>名称</th><td>ストーリートーキング®1Dayセミナー＆アカデミー13期説明会</td></tr>
+      <tr><th>名称</th><td>買いたくなる1分ストーリー実践勉強会<br><span class="note">宝来式ストーリートーキング®</span></td></tr>
       <tr><th>講師</th><td>宝来光子</td></tr>
-      <tr><th>セミナー終了後</th><td>セミナー終了後、ストーリートーキング®アカデミー13期についてのご紹介をいたします。</td></tr>
       <tr><th>参加費</th><td>3,300円（税込）</td></tr>
-      <tr><th>開催方法</th><td>オンライン（Zoom）／3時間</td></tr>
-      <tr><th>定員</th><td>最大8名・先着順。定員に達し次第締切</td></tr>
+      <tr><th>開催方法</th><td>オンライン（Zoom）／各回2時間</td></tr>
+      <tr><th>定員</th><td>各回20名・先着順。定員に達し次第締切</td></tr>
       <tr><th>参加条件</th><td>実践形式のため、Zoomでお顔出し（カメラON）ができる方のみご参加いただけます。</td></tr>
       <tr><th>お支払い方法</th><td>クレジットカード または 銀行振込<br><span class="note">お申込み時にお選びください。</span></td></tr>
       <tr><th>キャンセル・返金</th><td>原則として返金はいたしません。ただし、やむを得ない場合で別日程にお席が確保できるときは、振替できる場合がありますので、ご連絡ください。<br><a href="kiyaku.html#terms">受講規約・キャンセル規定を見る</a></td></tr>
-      <tr><th>銀行振込の期限</th><td>セミナー開始の<b>12時間前まで</b>に、指定の銀行口座への着金をお願いします。期限を過ぎると入金確認が間に合わず、参加手続きができません。12時間前を過ぎてのお申込みは、クレジットカード決済をご利用ください。</td></tr>
+      <tr><th>銀行振込の期限</th><td>勉強会開始の<b>12時間前まで</b>に、指定の銀行口座への着金をお願いします。期限を過ぎると入金確認が間に合わず、参加手続きができません。12時間前を過ぎてのお申込みは、クレジットカード決済をご利用ください。</td></tr>
       <tr><th>アーカイブ</th><td>録画・アーカイブの配信はございません。当日リアルタイムでご参加ください。</td></tr>
       <tr><th>お申込みの流れ</th><td>お申込み（お支払い方法を選択） → ご入金方法をメールでご案内 → ご入金確認後に参加URLをご案内</td></tr>
     </table>
     <div class="notice"><b>お申込み前にご確認ください</b><ul><li><b>銀行振込</b>：開始12時間前までに着金をお願いします。期限を過ぎると参加手続きができません。12時間前を過ぎてのお申込みは、クレジットカード決済をご利用ください。</li><li><b>アーカイブ</b>：録画・アーカイブの配信はございません。当日リアルタイムでご参加ください。</li><li><b>お顔出し</b>：実践形式のため、Zoomでお顔出し（カメラON）ができる方のみご参加いただけます。</li></ul></div>
     <p class="agree">お申込みの前に、<a href="kiyaku.html#terms">受講規約・キャンセル規定</a>、<a href="kiyaku.html#tokushoho">特定商取引法に基づく表記</a>、<a href="kiyaku.html#privacy">プライバシーポリシー</a>をご確認ください。お申込みをもって、内容に同意いただいたものとさせていただきます。</p>
     <div class="cta-row">
-      <a class="btn pulse" data-form href="#" target="_blank" rel="noopener">11月22日のセミナーに申し込む</a>
+      <a class="btn pulse" data-form href="#" target="_blank" rel="noopener">日程を選んで勉強会に申し込む</a>
     </div>
   </div>
 </section>
@@ -555,13 +600,13 @@ footer a{color:var(--gold-l)}
     <p class="eyebrow">FAQ</p>
     <h2>よくあるご質問</h2>
     <details><summary>人前で話すのが苦手ですが、参加できますか？</summary><p>はい、大丈夫です。初めて学ぶ方にも分かりやすい内容で構成しており、ワークを通して少しずつ自信をつけていただけます。</p></details>
-    <details><summary>セミナーの開催日時を教えてください。</summary><p>最終回は2026年11月22日（日）10:00〜13:00（日本時間）です。Zoomで開催します。</p></details>
-    <details><summary>顔出し参加は必須ですか？</summary><p>はい。実践形式のセミナーのため、Zoomでお顔出し（カメラON）ができる方のみご参加いただけます。</p></details>
+    <details><summary>勉強会の開催日時を教えてください。</summary><p>2027年1月12日（火）・1月15日（金）・1月21日（木）の3回、いずれも14:00〜16:00（日本時間）です。内容はすべて同じですので、ご都合の良い日程を1つお選びください。Zoomで開催します。</p></details>
+    <details><summary>顔出し参加は必須ですか？</summary><p>はい。実践形式のため、Zoomでお顔出し（カメラON）ができる方のみご参加いただけます。</p></details>
     <details><summary>録画・アーカイブはありますか？</summary><p>録画・アーカイブの配信はございません。当日リアルタイムでご参加ください。</p></details>
     <details><summary>書籍を持っていなくても受講できますか？</summary><p>はい、書籍をお持ちでない方もご参加いただけます。あわせてお読みいただくと、より理解が深まります。</p></details>
-    <details><summary>お支払い方法を教えてください。</summary><p>クレジットカードまたは銀行振込のいずれかを、お申込み時にお選びいただけます。お申込み後、ご入金方法についてメールでご案内します。ご入金の確認後、参加URLをお送りします。</p><p>銀行振込は、セミナー開始の12時間前までに着金をお願いします。期限を過ぎると入金確認が間に合わず、参加手続きができません。12時間前を過ぎてのお申込みは、クレジットカード決済をご利用ください。</p></details>
+    <details><summary>お支払い方法を教えてください。</summary><p>クレジットカードまたは銀行振込のいずれかを、お申込み時にお選びいただけます。お申込み後、ご入金方法についてメールでご案内します。ご入金の確認後、参加URLをお送りします。</p><p>銀行振込は、勉強会開始の12時間前までに着金をお願いします。期限を過ぎると入金確認が間に合わず、参加手続きができません。12時間前を過ぎてのお申込みは、クレジットカード決済をご利用ください。</p></details>
     <details><summary>キャンセル・返金はできますか？</summary><p>原則として、返金はいたしません。ただし、やむを得ない場合で、お席が確保できるときは、別日程に振替できる場合がございますので、ご連絡ください。詳しくは<a href="kiyaku.html#terms">受講規約・キャンセル規定</a>をご確認ください。</p></details>
-    <details><summary>申込み方法を教えてください。</summary><p>「11月22日のセミナーに申し込む」ボタンから申込みフォームに進み、必要事項をご入力ください。</p></details>
+    <details><summary>申込み方法を教えてください。</summary><p>「日程を選んで勉強会に申し込む」ボタンから申込みフォームに進み、ご希望の日程をお選びのうえ、必要事項をご入力ください。</p></details>
   </div>
 </section>
 
@@ -570,8 +615,8 @@ footer a{color:var(--gold-l)}
   <div class="wrap narrow">
     <p class="eyebrow" style="justify-content:center;color:var(--gold-l)">JOIN US</p>
     <h2>あなたの想いを、<br><em>あなたの言葉</em>で。</h2>
-    <p>宝来式人生を変えるトークメソッド「ストーリートーキング®」<br>11月22日（日）10:00〜13:00<br>オンライン／3,300円（税込）／定員8名／顔出し参加</p>
-    <div class="cta-row"><a class="btn pulse" data-form href="#" target="_blank" rel="noopener">11月22日のセミナーに申し込む</a></div>
+    <p>買いたくなる1分ストーリー実践勉強会<br>2027年1月12日（火）・15日（金）・21日（木）14:00〜16:00<br>オンライン／各回2時間／3,300円（税込）／各回20名／顔出し参加</p>
+    <div class="cta-row"><a class="btn pulse" data-form href="#" target="_blank" rel="noopener">日程を選んで勉強会に申し込む</a></div>
     <p class="agree on-dark">お申込みの前に、<a href="kiyaku.html#terms">受講規約・キャンセル規定</a>をご確認ください。</p>
   </div>
 </section>
@@ -579,14 +624,14 @@ footer a{color:var(--gold-l)}
 
 <footer>
   <div class="wrap">
-    <p>ストーリートーキング®1Dayセミナー＆アカデミー13期説明会<br>講師：宝来光子／主催：株式会社belleVie</p>
+    <p>買いたくなる1分ストーリー実践勉強会（宝来式ストーリートーキング®）<br>講師：宝来光子／主催：株式会社belleVie</p>
     <p><a href="kiyaku.html#terms">受講規約・キャンセル規定</a>　｜　<a href="kiyaku.html#tokushoho">特定商取引法に基づく表記</a>　｜　<a href="kiyaku.html#privacy">プライバシーポリシー</a></p>
     <p>お問い合わせ：<a href="mailto:info@bellevie.co.jp">info@bellevie.co.jp</a></p>
     <p>© Story Talking® Academy</p>
   </div>
 </footer>
 
-<div class="sticky" id="sticky"><a class="btn" data-form href="#" target="_blank" rel="noopener">11月22日の回に申し込む</a></div>
+<div class="sticky" id="sticky"><a class="btn" data-form href="#" target="_blank" rel="noopener">日程を選んで申し込む</a></div>
 
 <script>
 /* ===== 設定（次回募集はここを書き換え） ===== */
@@ -599,7 +644,9 @@ const CONFIG = {
   //   "new"    = オレンジの「追加開催」マーク付き・緑の「受付中」（4番目で文言変更可）
   //   省略     = 緑の「受付中」
   slots: [
-    ["11月22日（日）","10:00〜13:00"]
+    ["2027年1月12日（火）","14:00〜16:00"],
+    ["2027年1月15日（金）","14:00〜16:00"],
+    ["2027年1月21日（木）","14:00〜16:00"]
   ]
 };
 
@@ -637,7 +684,7 @@ const io=new IntersectionObserver(es=>{
   es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));
   sticky.classList.toggle("hide",vis.size>0);
 },{threshold:.15});
-[document.querySelector(".infoband"),document.getElementById("extra"),document.getElementById("schedule"),document.querySelector(".final")].forEach(t=>io.observe(t));
+[document.getElementById("top"),document.querySelector(".infoband"),document.getElementById("extra"),document.getElementById("schedule"),document.querySelector(".final")].forEach(t=>io.observe(t));
 </script>
 </body>
 </html>
